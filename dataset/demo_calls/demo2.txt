@@ -1,0 +1,31 @@
+Agent: Hello, thanks for meeting. Can you describe your plumbing business and your current call handling?
+
+Client: Yes, we're Apex Plumbing. We handle residential and commercial plumbing. Mostly pipes, water heaters, and clogs. 
+
+Agent: How are calls managed currently?
+
+Client: Our office manager answers during the day. After hours, we use an answering service but they are too slow to dispatch.
+
+Agent: What's an emergency for you?
+
+Client: Burst pipes, major flooding, or a backed up sewer line. 
+
+Agent: How should Clara handle those emergencies?
+
+Client: She needs to collect name, number, address immediately. Then try to transfer to the on-call plumber's cell phone right away.
+
+Agent: And if the plumber doesn't answer?
+
+Client: Just tell them we got their info and the plumber will call back within 15 minutes. 
+
+Agent: What about non-emergencies?
+
+Client: Like a leaky faucet or wanting an estimate? Just gather the info and we'll call them the next morning.
+
+Agent: Business hours and location?
+
+Client: We are in Seattle. I think our hours are 7am to 4pm, but I need to check.
+
+Agent: Any software integration?
+
+Client: We use Housecall Pro, but no specific rules yet.

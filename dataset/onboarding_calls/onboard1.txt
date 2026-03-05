@@ -1,0 +1,15 @@
+Agent: Hi, we have your initial setup ready. Let's confirm your business hours and any new rules for Guardian Fire Protection.
+
+Client: Great. Our official hours are 8:00 AM to 5:00 PM, Central Time. Monday through Friday.
+
+Agent: Perfect. Any new rules regarding emergencies or call routing?
+
+Client: Yes, a big one. For fire alarms, Clara needs to explicitly ask if the customer sees smoke or fire. If they say yes, she MUST tell them to hang up and dial 911 immediately. We cannot dispatch for active fires.
+
+Agent: Understood. What if it's just a false alarm or a beep?
+
+Client: Then it follows the normal emergency path: collect info, try to transfer to dispatch.
+
+Agent: Anything regarding the ServiceTrade integration?
+
+Client: We still want dispatch to review sprinkler leaks manually, but for extinguisher inspections (non-emergency), Clara can now log those directly into ServiceTrade as a new request.

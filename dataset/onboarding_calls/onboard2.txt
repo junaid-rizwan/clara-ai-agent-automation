@@ -1,0 +1,11 @@
+Agent: Let's finalize the setup for Apex Plumbing. Did you confirm your business hours?
+
+Client: Yes, we are open 7:00 AM to 4:00 PM Pacific Time, Monday through Friday.
+
+Agent: Excellent. Any new protocols for emergencies?
+
+Client: Yes, if someone calls after hours with a burst pipe or major flooding, Clara needs to explicitly warn them that there is a standard $250 after-hours emergency dispatch fee before trying to transfer the call. If they disagree, log it as non-urgent.
+
+Agent: Got it. Any updates on Housecall Pro?
+
+Client: For non-emergencies, Clara should put the lead directly into Housecall Pro. But for water heater replacements, she should ask if it's Gas or Electric before saving it.

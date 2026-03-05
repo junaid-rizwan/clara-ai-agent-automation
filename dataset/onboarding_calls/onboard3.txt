@@ -1,0 +1,11 @@
+Agent: Reviewing the account for CoolBreeze HVAC. Let's confirm hours.
+
+Client: It's 8:00 AM to 6:00 PM Eastern Time, Monday to Friday. Saturday is 9:00 AM to 1:00 PM.
+
+Agent: What about new rules for AC emergencies?
+
+Client: We've had issues with people calling emergency for old systems out of warranty. Clara should ask if the system is under our CoolBreeze Warranty Plan. If it's not and they call after hours, tell them we only dispatch emergency techs for warranty members, and we'll see them next business day.
+
+Agent: How about ServiceTitan integration?
+
+Client: No changes there. All non-emergency leads still create a lead in ServiceTitan automatically.

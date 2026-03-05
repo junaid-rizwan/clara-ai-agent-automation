@@ -1,0 +1,57 @@
+Agent: Hi, thanks for taking the time today. Could you tell me a little about your company and how you currently handle incoming service calls?
+
+Client: Sure. Our company is called Guardian Fire Protection. We service commercial fire protection systems — mostly sprinkler systems, fire alarms, and extinguishers.
+
+Agent: Got it. And how are calls handled today?
+
+Client: Right now everything goes to our office line. During the day our dispatcher answers the calls. But after hours it rolls to a voicemail box and honestly we miss a lot of emergency calls that way.
+
+Agent: What kinds of situations would you consider emergencies?
+
+Client: Anything involving an active sprinkler leak for sure. Also if a fire alarm system is going off in a building or if a customer says their system is malfunctioning and causing alarms.
+
+Agent: Understood. What happens when those calls come in today?
+
+Client: If it's during office hours the dispatcher usually figures out if it’s urgent and then calls one of our on-call technicians. But sometimes customers don’t explain things clearly and the dispatcher has to ask a lot of questions.
+
+Agent: And after hours?
+
+Client: After hours we basically rely on customers leaving a voicemail and someone checking it. That’s the big problem we're trying to solve.
+
+Agent: Makes sense. If Clara were answering the calls, what would you want it to do first?
+
+Client: Ideally it would greet the caller, ask what they need, and quickly figure out if it's an emergency or not.
+
+Agent: And if it is an emergency?
+
+Client: If it's a sprinkler leak or a fire alarm issue, it should immediately collect the caller's name, phone number, and the service address. After that it should try to transfer the call to our dispatch line.
+
+Agent: Okay. And if the transfer doesn't go through?
+
+Client: If nobody answers, Clara should apologize and let the caller know someone will get back to them quickly.
+
+Agent: What about non-emergency calls?
+
+Client: For things like extinguisher inspections or routine maintenance, Clara can just collect the customer's contact information and a brief description of the issue so our office can follow up.
+
+Agent: That makes sense. Are there any systems or software you use for service management?
+
+Client: Yeah we use ServiceTrade to manage our jobs and dispatching.
+
+Agent: Any specific rules around that integration?
+
+Client: Well one thing — we never want sprinkler jobs automatically created in ServiceTrade from a phone call. Those should always be reviewed by dispatch first.
+
+Agent: Understood. Do you know your business hours offhand?
+
+Client: Our office is open weekdays during normal business hours but I’d have to confirm the exact times.
+
+Agent: No problem. And your office location?
+
+Client: We're based in Dallas, Texas.
+
+Agent: Great. Anything else you'd want Clara to handle?
+
+Client: Mostly just making sure emergency callers reach someone quickly and that non-urgent requests get captured so our team can call them back.
+
+Agent: Perfect, that gives us a great starting point.

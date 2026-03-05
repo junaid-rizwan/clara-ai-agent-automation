@@ -1,0 +1,31 @@
+Agent: How can I help you today?
+
+Client: I run Volt Electrical. We need an AI answering service because we miss calls when our electricians are out on the field and we have no office staff. 
+
+Agent: How do calls go right now?
+
+Client: All calls just go to a cell phone that one of the guys carries. If he's busy, it goes to voicemail.
+
+Agent: Tell me what constitutes an emergency.
+
+Client: If power is completely out in a house or building, or if there's sparks coming from an outlet or breaker panel. We tell people to call 911 if there's fire, of course.
+
+Agent: If Clara gets one of these emergencies, what should she do?
+
+Client: Get the address, name, phone, and then send a text message to our main emergency dispatcher number and transfer the call directly to that line.
+
+Agent: If the transfer fails?
+
+Client: Let them know the on-call electrician is notified via text and will call them back ASAP from a different number.
+
+Agent: And for routine issues like adding an outlet?
+
+Client: Just get their info and say someone will call them tomorrow to schedule.
+
+Agent: Business hours?
+
+Client: 9 to 5, Monday through Friday. Based in Phoenix, Arizona.
+
+Agent: Do you use any specific software?
+
+Client: Jobber. No special rules right now.

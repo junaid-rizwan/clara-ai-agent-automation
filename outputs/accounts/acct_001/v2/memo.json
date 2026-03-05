@@ -1,0 +1,44 @@
+{
+  "account_id": "acct_001",
+  "company_name": "Guardian Fire Protection",
+  "business_hours": {
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "start": "08:00",
+    "end": "17:00",
+    "timezone": "America/Chicago"
+  },
+  "office_address": "Dallas, Texas",
+  "services_supported": [
+    "Commercial Fire Protection Systems",
+    "Sprinkler System Maintenance",
+    "Fire Alarm System Repair"
+  ],
+  "emergency_definition": [
+    "Active Sprinkler Leak",
+    "Fire Alarm System Malfunctioning"
+  ],
+  "emergency_routing_rules": {
+    "route_to_dispatch": true
+  },
+  "non_emergency_routing_rules": "collect_customer_info_and_follow_up_later",
+  "call_transfer_rules": {
+    "automatically_transfer_to_dispatch": false,
+    "review_by_dispatch_before_creation": true
+  },
+  "integration_constraints": [
+    "ServiceTrade"
+  ],
+  "after_hours_flow_summary": "Collect customer info, attempt transfer to dispatch, or leave voicemail.",
+  "office_hours_flow_summary": "Greet caller, ask purpose, collect name and phone, route or transfer, fallback if transfer fails, ask if anything else, close.",
+  "questions_or_unknowns": [
+    "What are the exact business hours?",
+    "Are there any specific rules for sprinkler job creation in ServiceTrade?"
+  ],
+  "notes": ""
+}

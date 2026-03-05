@@ -1,0 +1,31 @@
+Agent: Hi, could you tell me about your HVAC company and how you handle calls?
+
+Client: We're CoolBreeze HVAC based in Miami. We do AC repairs and installations. 
+
+Agent: How do you handle calls now?
+
+Client: We have a receptionist who is overwhelmed during summer. After hours goes to voicemail.
+
+Agent: What is considered an emergency?
+
+Client: If it's above 90 degrees outside and their AC is completely dead, especially if they have elderly or infants in the house.
+
+Agent: And if it is an emergency?
+
+Client: Clara should ask for their name, phone, address, and then transfer to our emergency dispatch line.
+
+Agent: If it fails to transfer?
+
+Client: Let them know the dispatcher will be paged and will return the call.
+
+Agent: For non-emergencies?
+
+Client: Collect details, and tell them we will schedule them during regular hours. 
+
+Agent: Software?
+
+Client: ServiceTitan. We want all non-emergency calls to create a lead in ServiceTitan automatically.
+
+Agent: Hours?
+
+Client: Not sure exactly, 8 to 5 or 6 PM on weekdays.

@@ -1,0 +1,15 @@
+Agent: SecureKey Locksmith, let's wrap up your setup.
+
+Client: Happy to. Our "normal" pricing hours are 8:00 AM to 8:00 PM CST, Monday to Sunday.
+
+Agent: What about the ID verification we discussed?
+
+Client: Yes, for all lockouts, Clara should explicitly ask: "Do you have a valid ID with your current address or your vehicle registration on hand?" If they say no, she needs to warn them we cannot unlock the property without it, but still try to transfer.
+
+Agent: What happens with Google Calendar?
+
+Client: No integration needed yet. Just email us the non-emergency locked out requests.
+
+Agent: Can you give me an example of what Clara should say if you don't answer an emergency transfer?
+
+Client: "I apologize, our technicians are currently assisting other customers. I'd recommend contacting another local locksmith so you aren't left waiting."

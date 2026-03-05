@@ -1,0 +1,31 @@
+Agent: Hello, thanks for sharing some details about your locksmith business.
+
+Client: We're SecureKey Locksmith based in Chicago. We help with home, auto and commercial lockouts.
+
+Agent: How are you managing calls today?
+
+Client: My partner and I just answer them directly since we have a toll free number that rings both our phones. It's chaotic.
+
+Agent: What's considered an emergency lockout?
+
+Client: Any auto lockout, or someone locked out of their house at night or in bad weather. Also if someone is locked inside.
+
+Agent: And what should Clara do if it's an emergency lockout?
+
+Client: Collect name, phone, location. Most importantly, ask if they have ID to prove residence or ownership of the vehicle. Then transfer to my cell.
+
+Agent: If you don't answer?
+
+Client: Apologize and say we are dispatching all units and are currently full. They'll need to call another service, honestly. We don't want to leave them waiting.
+
+Agent: What about non-emergencies?
+
+Client: Like installing a new deadbolt or rekeying an office? Just collect the details and say we'll follow up today in a few hours.
+
+Agent: Great. Are there specific business hours?
+
+Client: We operate 24/7 essentially, but "normal" hours for non-emergency pricing are 8 AM to 8 PM local time.
+
+Agent: Software?
+
+Client: Just Google Calendar and a spreadsheet for now.

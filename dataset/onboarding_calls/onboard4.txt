@@ -1,0 +1,15 @@
+Agent: Volt Electrical, confirming hours.
+
+Client: 9:00 AM to 5:00 PM Mountain Standard Time, Monday to Friday.
+
+Agent: We need to set some ground rules for power outages. Some areas are handled by the utility.
+
+Client: Good point. If a customer reports a power outage affecting their whole street, Clara should tell them to contact their local utility company right away. We only deal with house-specific issues, like blown main panels.
+
+Agent: Are there any specific safety warnings Clara should give?
+
+Client: Yes! For ANY electrical emergency, she MUST say: Please do not touch any exposed wires or water near outlets.
+
+Agent: I'll add that to the after hours flow summary. Any changes for Jobber?
+
+Client: Clara can add non-emergency requests as new requests in Jobber but don't schedule them, we'll assign the dates.
